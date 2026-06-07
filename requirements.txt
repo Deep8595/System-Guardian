@@ -1,0 +1,11 @@
+Goal:
+
+    Create a modern Linux Desktop Application that monitors System health in real time and helps users diagnose performance issues.
+
+Think of it as a combination of:
+                                htop
+                                Glances
+                                GNOME System monitors
+
+but with a cleaner UI and more intelligent insights.
+
